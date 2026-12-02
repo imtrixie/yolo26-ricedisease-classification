@@ -250,7 +250,7 @@ function Index() {
                     <Badge variant="outline" className={severityBadge(disease.severity).cls}>
                       Mức độ: {severityBadge(disease.severity).label}
                     </Badge>
-                    {disease.key === "khoe_manh" && <CheckCircle2 className="size-4 text-success" />}
+                    {disease.key === "normal" && <CheckCircle2 className="size-4 text-success" />}
                   </div>
                 </div>
 
@@ -323,6 +323,7 @@ function Index() {
               <div className="grid sm:grid-cols-2 gap-3 max-h-[420px] overflow-y-auto pr-1">
                 {history.map((h) => {
                   const d = DISEASES[h.result.diseaseKey];
+                  if (!d) return null;
                   const sev = severityBadge(d.severity);
                   return (
                     <button
