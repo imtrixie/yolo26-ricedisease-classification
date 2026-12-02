@@ -355,13 +355,13 @@ function Index() {
               <h3 className="font-semibold mb-4">Thống kê bệnh</h3>
               <div className="space-y-3">
                 {statEntries.map(([key, count]) => {
-                  const d = DISEASES[key];
-                  return (
-                    <div key={key}>
-                      <div className="flex items-center justify-between text-sm mb-1">
-                        <span className="truncate pr-2">{d.name}</span>
-                        <span className="font-semibold tabular-nums">{count}</span>
-                      </div>
+              const d = DISEASES[key];
+              return (
+                <div key={key}>
+                  <div className="flex items-center justify-between text-sm mb-1">
+                    <span className="truncate pr-2">{d?.name ?? key}</span>
+                    <span className="font-semibold tabular-nums">{count}</span>
+                  </div>
                       <div className="h-2 rounded-full bg-muted overflow-hidden">
                         <div
                           className="h-full bg-primary transition-all"
