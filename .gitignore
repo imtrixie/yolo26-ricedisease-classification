@@ -1,0 +1,29 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+ricelleaf-ai-source/node_modules/
+ricelleaf-ai-source/.vite/
+ricelleaf-ai-source/.tanstack/
+ricelleaf-ai-source/dist/
+
+# Dataset and training outputs
+paddy-disease-classification/
+kfold_tmp/
+runs/
+
+# Editors and OS
+.vscode/
+ricelleaf-ai-source/.workspace/
+ricelleaf-ai-source/.lovable/
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
